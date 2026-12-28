@@ -6,8 +6,6 @@
 [![SQLite / Drift](https://img.shields.io/badge/Storage-Drift%20SQLite-003B57?logo=sqlite)](https://drift.simonbinder.eu/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-# Offline-First Enterprise Asset Management Engine
-
 Sistema mobile de alta confiabilidade voltado ao gerenciamento de ativos industriais em ambientes de conectividade intermitente ou severamente degradada (*Air-Gapped* / *Degraded Field Conditions*). Projetado segundo os pilares de **Confiabilidade**, **Eficiência de Desempenho (Zero UI Jank)** e **Consistência Eventual Determinística**.
 
 ---
